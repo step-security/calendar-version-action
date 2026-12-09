@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "reimplemented",
+  "action_type": "node",
+  "upstream": {
+    "repository": "alepee/calendar-version-action",
+    "synced_tag": "v2",
+    "synced_commit": "727e2b1eca05fa95ee77e336e2a60c2bda403017",
+    "archived": false
+  }
+}
